@@ -1,0 +1,47 @@
+info
+Notificación
+Looker Studio ahora se llama Data Studio. Para obtener más información, consulta nuestro blog .
+Cerrar
+data Aysen
+Restablecer
+Compartir
+arrow_drop_down
+INDOOR
+OUTDOOR
+Página sin título
+keyboard_arrow_left
+OUTDOOR
+34
+35
+36
+37
+38
+39
+40
+15 jun 2024, 15
+8 ago 2024, 12
+1 oct 2024, 9
+24 nov 2024, 6
+17 ene 2025, 3
+12 mar 2025, 0
+4 may 2025, 21
+27 jun 2025, 18
+20 ago 2025, 15
+13 oct 2025, 12
+6 dic 2025, 9
+29 ene 2026, 6
+24 mar 2026, 3
+17 may 2026, 0
+9 jul 2026, 21
+1 sept 2…
+-200
+0
+200
+400
+600
+timeStamp (Fecha y hora)
+pm25
+idSensor
+▼
+Fecha de la última actualización: 1/9/2026 19:27:10
+Política de Privacidad
